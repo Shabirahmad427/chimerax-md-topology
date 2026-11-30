@@ -7,15 +7,15 @@ set. Keep the topology and trajectory in the same atom order.
 
 ## Install
 
-In the ChimeraX command line, install the bundled wheel. Use its absolute
+In the ChimeraX command line, install the [bundled wheel](dist/chimerax_mdtopology-0.1.0-py3-none-any.whl). Use its absolute
 path if ChimeraX's working directory is elsewhere.
 
 ```text
-toolshed install chimerax-amber-topology/dist/chimerax_mdtopology-0.1.0-py3-none-any.whl userOnly true noDeps true
+toolshed install dist/chimerax_mdtopology-0.1.0-py3-none-any.whl userOnly true noDeps true
 ```
 
 To build and install from source, use
-`devel install chimerax-amber-topology user true noDeps true`.
+`devel install . user true noDeps true`.
 The bundle was tested on ChimeraX 1.13rc and uses its atomic and MD libraries.
 
 ## Open a topology and trajectory

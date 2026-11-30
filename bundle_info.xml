@@ -1,0 +1,25 @@
+<BundleInfo name="ChimeraX-MDTopology" version="0.1.0" package="chimerax.md_topology"
+            minSessionVersion="1" maxSessionVersion="1">
+  <Author>Shabirahmad427</Author>
+  <Email>121692534+Shabirahmad427@users.noreply.github.com</Email>
+  <URL>https://github.com/Shabirahmad427/chimerax-md-topology</URL>
+  <Synopsis>Open AMBER and CHARMM topologies with MD coordinates</Synopsis>
+  <Description>Build ChimeraX atomic structures directly from PARM7 or PSF and a trajectory.</Description>
+  <Categories><Category name="Molecular Dynamics"/></Categories>
+  <Classifiers><PythonClassifier>License :: OSI Approved :: MIT License</PythonClassifier><PythonClassifier>Programming Language :: Python :: 3</PythonClassifier></Classifiers>
+  <Dependencies>
+    <Dependency name="ChimeraX-Core" version=">=1"/>
+    <Dependency name="ChimeraX-Atomic" version=">=1"/>
+    <Dependency name="ChimeraX-MDcrds" version=">=2"/>
+  </Dependencies>
+  <Providers manager="data formats">
+    <Provider name="AMBER parameter topology" nicknames="parm7,prmtop" suffixes=".parm7,.prmtop"
+              category="Molecular structure"/>
+    <Provider name="PSF topology with MD coordinates" nicknames="mdpsf" suffixes=".psf"
+              category="Molecular structure"/>
+  </Providers>
+  <Providers manager="open command">
+    <Provider name="parm7" want_path="true"/>
+    <Provider name="mdpsf" want_path="true" is_default="false"/>
+  </Providers>
+</BundleInfo>
