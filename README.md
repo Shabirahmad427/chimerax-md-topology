@@ -7,11 +7,11 @@ set. Keep the topology and trajectory in the same atom order.
 
 ## Install
 
-In the ChimeraX command line, install the [bundled wheel](dist/chimerax_mdtopology-0.1.0-py3-none-any.whl). Use its absolute
+In the ChimeraX command line, install the [bundled wheel](dist/chimerax_mdtopology-0.1.1-py3-none-any.whl). Use its absolute
 path if ChimeraX's working directory is elsewhere.
 
 ```text
-toolshed install dist/chimerax_mdtopology-0.1.0-py3-none-any.whl userOnly true noDeps true
+toolshed install dist/chimerax_mdtopology-0.1.1-py3-none-any.whl userOnly true noDeps true
 ```
 
 To build and install from source, use
